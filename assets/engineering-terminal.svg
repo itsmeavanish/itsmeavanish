@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" aria-labelledby="title desc">
+<title id="title">Avanish Upadhyay — AI and Backend Systems Engineer</title>
+<desc id="desc">Animated developer terminal with a blinking cursor and flowing signals through an agent runtime.</desc>
+<defs>
+  <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0D1726"/><stop offset="1" stop-color="#09111D"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#20D9B0"/><stop offset="1" stop-color="#63A9FF"/></linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#263A50" stroke-opacity=".24"/></pattern>
+</defs>
+<rect x="1" y="1" width="958" height="298" rx="15" fill="url(#panel)" stroke="#30445D" stroke-width="2"/>
+<path d="M16 1H944Q959 1 959 16V47H1V16Q1 1 16 1Z" fill="#17263A"/>
+<circle cx="25" cy="24" r="6" fill="#FD7478"/><circle cx="45" cy="24" r="6" fill="#F6C76B"/><circle cx="65" cy="24" r="6" fill="#4BD8A4"/>
+<text x="480" y="29" font-family="monospace" font-size="13" fill="#A5B9D0" text-anchor="middle">avanish@engineering:~</text>
+<rect x="1" y="47" width="958" height="251" fill="url(#grid)" opacity=".55"/>
+<path d="M615 67V278" stroke="#30445D" stroke-dasharray="4 8"/>
+<g font-family="monospace">
+  <text x="32" y="82" font-size="15" fill="#20D9B0">➜  ~ <tspan fill="#A5B9D0">whoami</tspan></text>
+  <text x="32" y="133" font-size="36" font-weight="700" fill="#F1F5FC">Avanish Upadhyay</text>
+  <rect x="32" y="148" height="3" width="270" rx="1.5" fill="url(#accent)"/>
+  <text x="32" y="184" font-size="18" font-weight="600" fill="#77B7FF">AI &amp; Backend Systems Engineer</text>
+  <text x="32" y="215" font-size="15" fill="#A5B9D0">Agent infrastructure · distributed systems · cloud</text>
+  <text x="32" y="260" font-size="14" fill="#20D9B0">➜  ~ <tspan fill="#D6E2F1">build. ship. iterate.</tspan></text>
+  <rect x="241" y="248" width="9" height="16" rx="1" fill="#20D9B0"><animate attributeName="opacity" values="1;1;0;0;1" dur="1.6s" repeatCount="indefinite"/></rect>
+  <text x="785" y="86" text-anchor="middle" font-size="11" fill="#8199B4" letter-spacing="2">AGENT EXECUTION</text>
+  <rect x="656" y="105" width="110" height="46" rx="8" fill="#13273A" stroke="#3A648D"/>
+  <rect x="799" y="105" width="110" height="46" rx="8" fill="#13273A" stroke="#3A648D"/>
+  <rect x="704" y="190" width="159" height="55" rx="8" fill="#102D2C" stroke="#24CFA8"/>
+  <text x="711" y="124" text-anchor="middle" font-size="12" fill="#7FB7F4">LLM</text><text x="711" y="139" text-anchor="middle" font-size="10" fill="#A5B9D0">planner</text>
+  <text x="854" y="124" text-anchor="middle" font-size="12" fill="#7FB7F4">TOOLS</text><text x="854" y="139" text-anchor="middle" font-size="10" fill="#A5B9D0">MCP / APIs</text>
+  <text x="783" y="212" text-anchor="middle" font-size="12" fill="#61E5C0">AGENT RUNTIME</text><text x="783" y="229" text-anchor="middle" font-size="10" fill="#A5B9D0">state · tasks · events</text>
+  <path d="M711 151V172H747V190M854 151V172H820V190" fill="none" stroke="#416482" stroke-width="2"/>
+  <circle r="4" fill="#68B2FF"><animateMotion dur="2.3s" repeatCount="indefinite" path="M711 151V172H747V190"/></circle>
+  <circle r="4" fill="#45E7BC"><animateMotion dur="1.9s" repeatCount="indefinite" path="M854 151V172H820V190"/></circle>
+  <circle cx="673" cy="268" r="4" fill="#45E7BC"><animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/></circle>
+  <text x="685" y="272" font-size="11" fill="#A5B9D0">systems online</text>
+</g>
+</svg>
