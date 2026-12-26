@@ -24,6 +24,12 @@ Previously, at **Winkget Express**, I worked on real-time dispatch services, Red
 
 ## 🚀 Selected projects
 
+### [FlakeDx](https://github.com/itsmeavanish/flakedx) — AI agent failure diagnosis
+
+Differential diagnosis for flaky AI agent tasks. Runs a task repeatedly through a reference agent, records each execution, and uses replay and environment probes to distinguish model variability from environmental failures. Every verdict includes the experimental evidence and its limitations.
+
+[Offline quickstart](https://github.com/itsmeavanish/flakedx#quickstart) · [Method](https://github.com/itsmeavanish/flakedx#the-method-in-six-lines) · [Technical report](https://github.com/itsmeavanish/flakedx/blob/main/docs/report/report.md)
+
 ### [TellGap](https://github.com/itsmeavanish/tellgap) — telemetry regression checker
 
 Detects when a change in logging or tracing makes two previously distinct failures indistinguishable. It provides a reproducible witness and suggests which telemetry rule to restore.
